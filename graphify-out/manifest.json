@@ -1,0 +1,176 @@
+{
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\.graphify_detect.json": {
+    "mtime": 1798396184.0711887,
+    "seen": 1798396363.7955017,
+    "ast_hash": "6ff39c3504a92e1879c8b61a31187502",
+    "semantic_hash": "6ff39c3504a92e1879c8b61a31187502"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\app\\globals.css": {
+    "mtime": 1798396169.7487233,
+    "seen": 1798396363.7955017,
+    "ast_hash": "9302c6bb0e3fa440e672f7ae818334b7",
+    "semantic_hash": "9302c6bb0e3fa440e672f7ae818334b7"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\app\\layout.tsx": {
+    "mtime": 1798396169.7487233,
+    "seen": 1798396363.7955017,
+    "ast_hash": "d934959fab33ea8aa80f81109ed4b77e",
+    "semantic_hash": "d934959fab33ea8aa80f81109ed4b77e"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\app\\page.tsx": {
+    "mtime": 1798396169.7691224,
+    "seen": 1798396363.7955017,
+    "ast_hash": "08d17b2ec820d3911a02405c70845f44",
+    "semantic_hash": "08d17b2ec820d3911a02405c70845f44"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\components\\setup-notice.tsx": {
+    "mtime": 1798396174.229727,
+    "seen": 1798396363.7955017,
+    "ast_hash": "0c3a79207b1590b8d807fe0a773b55b6",
+    "semantic_hash": "0c3a79207b1590b8d807fe0a773b55b6"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\eslint.config.mjs": {
+    "mtime": 1798395795.5152762,
+    "seen": 1798396363.7955017,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\actions\\auth.ts": {
+    "mtime": 1798396125.935316,
+    "seen": 1798396363.7955017,
+    "ast_hash": "10f698c7b4d4aec99846da44439c9869",
+    "semantic_hash": "10f698c7b4d4aec99846da44439c9869"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\actions\\clients.ts": {
+    "mtime": 1798396125.935316,
+    "seen": 1798396363.7955017,
+    "ast_hash": "2194b8366716ec08fd9ac0ff62ae12ee",
+    "semantic_hash": "2194b8366716ec08fd9ac0ff62ae12ee"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\actions\\profile.ts": {
+    "mtime": 1798396125.964848,
+    "seen": 1798396363.7955017,
+    "ast_hash": "45ae72c4a3f62c5622e7b01b55f5ef50",
+    "semantic_hash": "45ae72c4a3f62c5622e7b01b55f5ef50"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\actions\\reminders.ts": {
+    "mtime": 1798396125.9628341,
+    "seen": 1798396363.7955017,
+    "ast_hash": "72857716ee649cf103951640dc4d2235",
+    "semantic_hash": "72857716ee649cf103951640dc4d2235"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\actions\\requests.ts": {
+    "mtime": 1798396125.9628341,
+    "seen": 1798396363.7955017,
+    "ast_hash": "9953f04150c9f7c119f74cc20e4d25c4",
+    "semantic_hash": "9953f04150c9f7c119f74cc20e4d25c4"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\env.ts": {
+    "mtime": 1798396080.3090446,
+    "seen": 1798396363.7955017,
+    "ast_hash": "35c534e64df75ecad8945ae5c54a0ceb",
+    "semantic_hash": "35c534e64df75ecad8945ae5c54a0ceb"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\format.ts": {
+    "mtime": 1798396098.6006389,
+    "seen": 1798396363.7955017,
+    "ast_hash": "03f897b4a56fee2907cdb77466cf83e4",
+    "semantic_hash": "03f897b4a56fee2907cdb77466cf83e4"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\supabase\\client.ts": {
+    "mtime": 1798396080.3090446,
+    "seen": 1798396363.7955017,
+    "ast_hash": "9e1d2facffb884e4e6facb3f8391df8e",
+    "semantic_hash": "9e1d2facffb884e4e6facb3f8391df8e"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\supabase\\server.ts": {
+    "mtime": 1798396080.3090446,
+    "seen": 1798396363.7955017,
+    "ast_hash": "108af3322cf7f235972b334cb3042b49",
+    "semantic_hash": "108af3322cf7f235972b334cb3042b49"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\types.ts": {
+    "mtime": 1798396098.6006389,
+    "seen": 1798396363.7955017,
+    "ast_hash": "38cc317fbbb3188f2981661f80d4790c",
+    "semantic_hash": "38cc317fbbb3188f2981661f80d4790c"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\lib\\utils.ts": {
+    "mtime": 1798396080.3090446,
+    "seen": 1798396363.7955017,
+    "ast_hash": "d9837f38cc05303254571985e3164050",
+    "semantic_hash": "d9837f38cc05303254571985e3164050"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\next.config.ts": {
+    "mtime": 1798396080.3342428,
+    "seen": 1798396363.7955017,
+    "ast_hash": "10b37eb873650468f058ac95b3aad54c",
+    "semantic_hash": "10b37eb873650468f058ac95b3aad54c"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\package.json": {
+    "mtime": 1798395954.4425042,
+    "seen": 1798396363.7955017,
+    "ast_hash": "a5c93e5f1f579500d53d1d30ae44f11c",
+    "semantic_hash": "a5c93e5f1f579500d53d1d30ae44f11c"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\proxy.ts": {
+    "mtime": 1798396080.3298523,
+    "seen": 1798396363.7955017,
+    "ast_hash": "a63661fc92913fa7c3d7a0db78479d28",
+    "semantic_hash": "a63661fc92913fa7c3d7a0db78479d28"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\supabase\\migrations\\20261227000000_init.sql": {
+    "mtime": 1798396072.1117482,
+    "seen": 1798396363.7955017,
+    "ast_hash": "3171641ddfe862760c7974f671169672",
+    "semantic_hash": "3171641ddfe862760c7974f671169672"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\tsconfig.json": {
+    "mtime": 1798395802.0636215,
+    "seen": 1798396363.7955017,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\README.md": {
+    "mtime": 1798395795.485868,
+    "seen": 1798396363.7955017,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\docs\\escopo-mvp.md": {
+    "mtime": 1798395544.762679,
+    "seen": 1798396363.7955017,
+    "ast_hash": "bba93f93cff8d47beda0074d85c8514e",
+    "semantic_hash": "bba93f93cff8d47beda0074d85c8514e"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\public\\file.svg": {
+    "mtime": 1798395795.5870218,
+    "seen": 1798396363.7955017,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\public\\globe.svg": {
+    "mtime": 1798395795.5986667,
+    "seen": 1798396363.7955017,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\public\\next.svg": {
+    "mtime": 1798395795.631991,
+    "seen": 1798396363.7955017,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\public\\vercel.svg": {
+    "mtime": 1798395795.6488802,
+    "seen": 1798396363.7955017,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "C:\\Users\\Eobra\\Documents\\flowcenter\\public\\window.svg": {
+    "mtime": 1798395795.665378,
+    "seen": 1798396363.7955017,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
